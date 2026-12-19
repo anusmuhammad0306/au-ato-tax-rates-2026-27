@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "country": "Australia",
+    "currency": "AUD",
+    "source": "Australian Taxation Office (ATO) Schedules",
+    "documentation": "https://aussiepaycalculator.com/tax-rates-2026-27/"
+  },
+  "financialYears": {
+    "2025-26": {
+      "period": "2025-07-01 to 2026-06-30",
+      "residentBrackets": [
+        { "min": 0, "max": 18200, "baseTax": 0, "marginalRate": 0.0 },
+        { "min": 18201, "max": 45000, "baseTax": 0, "marginalRate": 0.16 },
+        { "min": 45001, "max": 135000, "baseTax": 4288, "marginalRate": 0.30 },
+        { "min": 135001, "max": 190000, "baseTax": 31288, "marginalRate": 0.37 },
+        { "min": 190001, "max": null, "baseTax": 51638, "marginalRate": 0.45 }
+      ],
+      "lito": { "maxOffset": 700, "phaseOutStart1": 37500, "taper1": 0.05, "phaseOutStart2": 45000, "taper2": 0.015, "zeroAt": 66667 },
+      "medicareLevy": { "rate": 0.02, "singleThreshold": 27222, "singleShadeOutEnd": 34027 },
+      "superGuaranteeRate": 0.12,
+      "concessionalCap": 30000,
+      "genuineRedundancy": { "base": 13100, "perYear": 6552, "etpCap": 260000 },
+      "evFuelEfficientLctLimit": 91387,
+      "atoCarLimit": 69674
+    },
+    "2026-27": {
+      "period": "2026-07-01 to 2027-06-30",
+      "residentBrackets": [
+        { "min": 0, "max": 18200, "baseTax": 0, "marginalRate": 0.0 },
+        { "min": 18201, "max": 45000, "baseTax": 0, "marginalRate": 0.15 },
+        { "min": 45001, "max": 135000, "baseTax": 4020, "marginalRate": 0.30 },
+        { "min": 135001, "max": 190000, "baseTax": 31020, "marginalRate": 0.37 },
+        { "min": 190001, "max": null, "baseTax": 51370, "marginalRate": 0.45 }
+      ],
+      "lito": { "maxOffset": 700, "phaseOutStart1": 37500, "taper1": 0.05, "phaseOutStart2": 45000, "taper2": 0.015, "zeroAt": 66667 },
+      "medicareLevy": { "rate": 0.02 },
+      "superGuaranteeRate": 0.12,
+      "concessionalCap": 32500,
+      "genuineRedundancy": { "base": 13598, "perYear": 6801, "etpCap": 265000 },
+      "evFuelEfficientLctLimit": 91661,
+      "atoCarLimit": 69883
+    }
+  }
+}
